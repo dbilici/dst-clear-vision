@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+*.zip
+workshop/
+workshop_preview_v*.png
