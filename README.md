@@ -4,6 +4,8 @@ Clear Vision is a client-only Don't Starve Together mod for hiding intrusive
 screen effects caused by selected equipment without hiding the equipped item
 or changing its gameplay behavior.
 
+![Clear Vision](workshop_preview.png)
+
 ## Supported effects
 
 - Bone Helm: suppresses the forced insanity vignette, colour filter, and
